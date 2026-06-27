@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Big Headphones
+Comment=Stream iPhone audio to your PC via Bluetooth
+Exec=/home/ali/phone_aduio/run
+Icon=audio-headphones
+Terminal=false
+Categories=AudioVideo;Audio;
+StartupNotify=true

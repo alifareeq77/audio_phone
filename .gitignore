@@ -1,0 +1,23 @@
+# Build output
+/build/
+*.o
+*.a
+*.so
+
+# Python leftovers
+__pycache__/
+*.py[cod]
+phone_audio/
+
+# Local / secrets
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
